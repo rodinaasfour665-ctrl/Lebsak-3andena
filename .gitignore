@@ -1,0 +1,64 @@
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+# Original model files stay local until an artifact distribution plan is approved.
+artifacts/
+# Keep generated browser profiles out of source control if used locally.
+tests/phase02/browser_profile/
+workspace_data/
+
+# Historical photographs: local-only; redistribution rights unverified.
+assets/historical_catalog/
+assets/.historical_catalog_extracting/
+updates/Lebsak_Historical_Thumbnails.zip
+
+# Team handover: local/private/restricted material stays outside regular Git.
+backups/
+distribution/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite3-wal
+*.sqlite3-shm
+research_insights/
+encoder_audit/
+updates/
+demo/
+docs/design_evidence/
+docs/handover/local_audit/
+tests/phase*/
+*.zip
+*.7z
+*.tar
+*.gz
+# Root-level historical outputs are data, not application configuration.
+/*_report.csv
+/*_consistency.csv
+/previous_components_report.csv
+/final_validated_forecast.json
+/live_inference_test.json
+/offline_inference_test.json
+/package_verification_report.csv
+/artifact_copy_report.csv
+/artifact_verification_report.csv
+/deployment_environment.json
+
+# Authorized team runtime packages
+!runtime_packages/*.zip

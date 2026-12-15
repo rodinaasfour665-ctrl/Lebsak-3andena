@@ -1,0 +1,10 @@
+:root, :host {
+  --tp-background: #FAF8F3; --tp-surface: #FFFFFF; --tp-sand: #DDD5C8;
+  --tp-primary: #4B6051; --tp-primary-dark: #35463B; --tp-accent: #B59472;
+  --tp-ink: #202421; --tp-muted: #626C63; --tp-border: #D8D1C5;
+  --tp-serif: 'Cormorant Garamond', Georgia, serif;
+  --tp-sans: Manrope, 'Segoe UI', sans-serif;
+  --tp-mono: 'IBM Plex Mono', Consolas, monospace;
+}
+
+:root,:host{--tp-blush:#E8D2C8;--tp-warm-beige:#D5BFB1;--tp-cream:#F5E8D6;--tp-taupe:#AE988A;--tp-muted-olive:#85816A}

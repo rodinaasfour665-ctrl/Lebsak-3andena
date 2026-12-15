@@ -1,0 +1,6 @@
+# Optional HTTP adapter; the Streamlit host calls Python services directly.
+# Versions match the verified local environment; Linux installation is unverified.
+-r requirements.txt
+fastapi==0.168.0
+uvicorn==0.56.0
+python-multipart==0.0.34

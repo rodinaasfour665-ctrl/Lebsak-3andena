@@ -1,0 +1,3 @@
+.tp-page-header {animation:tp-reveal .35s ease-out}
+@keyframes tp-reveal {from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.tp-page-header{animation:none}.tp-launch button{transition:none;transform:none!important}}

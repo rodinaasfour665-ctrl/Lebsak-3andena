@@ -1,0 +1,13 @@
+numpy
+pandas
+scikit-learn
+joblib
+streamlit
+Pillow
+plotly
+pyarrow
+sentence-transformers
+torch
+torchvision
+lightgbm
+xgboost

@@ -1,0 +1,12 @@
+.stButton > button {border-radius:5px;border:1px solid var(--tp-border);font-family:var(--tp-sans)}
+.stButton > button[kind="primary"] {background:var(--tp-primary);border-color:var(--tp-primary);color:#fff}
+[data-testid="stMetricValue"] {font-family:var(--tp-mono);color:var(--tp-primary)}
+.tp-launch {background:var(--tp-ink);color:var(--tp-background);padding:2rem;display:grid;gap:1rem;font-family:var(--tp-sans);border-top:3px solid var(--tp-accent)}
+.tp-launch .tp-label {font-size:.65rem;letter-spacing:.17em;color:var(--tp-sand)}
+.tp-launch p {font-family:var(--tp-serif);font-size:clamp(1.7rem,4vw,2.8rem);margin:0}
+.tp-launch button {font:600 1rem var(--tp-sans);color:white;background:var(--tp-primary);border:1px solid #8a9f90;border-radius:4px;padding:1rem 1.4rem;text-align:left;cursor:pointer;max-width:280px;transition:background .18s,transform .18s}
+.tp-launch button:hover {background:var(--tp-primary-dark);transform:translateY(-2px)}
+.tp-launch button:focus-visible {outline:3px solid var(--tp-accent);outline-offset:4px}
+.tp-launch button span {float:right;margin-left:2rem}
+.tp-status {font-size:.8rem;color:var(--tp-sand)}
+.tp-placeholder {padding:1rem;border:1px dashed var(--tp-border);color:var(--tp-muted);font-size:.85rem}

@@ -1,0 +1,21 @@
+{
+  "bundle": "Lebsak-SentenceBERT-Apache2-runtime.zip",
+  "bytes": 83404101,
+  "sha256": "c3ff20cde5fe36f28295dba1b3d5e8bd0d04db650c7ee51aa1699cdcfbdd07b8",
+  "license": "Apache-2.0 declared by local/upstream model card; notices retained",
+  "complete_application_runtime": false,
+  "no_weights_downloaded": true,
+  "files": [
+    "artifacts/encoder_weights/sentence_bert/1_Pooling/config.json",
+    "artifacts/encoder_weights/sentence_bert/config.json",
+    "artifacts/encoder_weights/sentence_bert/config_sentence_transformers.json",
+    "artifacts/encoder_weights/sentence_bert/model.safetensors",
+    "artifacts/encoder_weights/sentence_bert/modules.json",
+    "artifacts/encoder_weights/sentence_bert/README.md",
+    "artifacts/encoder_weights/sentence_bert/sentence_bert_config.json",
+    "artifacts/encoder_weights/sentence_bert/tokenizer.json",
+    "artifacts/encoder_weights/sentence_bert/tokenizer_config.json",
+    "docs/handover/licenses/Apache-2.0.txt"
+  ],
+  "excluded": "All H&M photos/data, learned project artifacts, embeddings and other weights pending separate rights review"
+}

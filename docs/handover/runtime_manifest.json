@@ -1,0 +1,1648 @@
+{
+  "schema_version": 1,
+  "installation_root": "project root",
+  "entries": [
+    {
+      "path": "artifacts/aligned_image_embeddings.npy",
+      "bytes": 540375168,
+      "sha256": "f743922297ae2bbb126bd2b1b3333fb284b81518b189acd2248d2ceb02bca288",
+      "purpose": "Aligned 1280-dimensional historical visual embeddings",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/aligned_text_embeddings.npy",
+      "bytes": 162112640,
+      "sha256": "05641eeb967ceffae4bbe43b9f1dd02ad6a3d6f930fb57c86f328f6d75425075",
+      "purpose": "Aligned 384-dimensional historical text embeddings",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/encoder_weights/sentence_bert/1_Pooling/config.json",
+      "bytes": 90,
+      "sha256": "4fef0a7e8c8ee36e74c0fad89bab60ade72324442d43f559ea219bb7c2580710",
+      "purpose": "Local Sentence-BERT tokenizer/encoder",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "APACHE_2_DECLARED_MODEL_CARD_RETAIN_LICENSE_AND_ATTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/encoder_weights/sentence_bert/README.md",
+      "bytes": 10502,
+      "sha256": "dcd602d2fd35c203a247304a06fec6654a12f7941b739f9221a064fe8dc3b7f0",
+      "purpose": "Local Sentence-BERT tokenizer/encoder",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "APACHE_2_DECLARED_MODEL_CARD_RETAIN_LICENSE_AND_ATTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/encoder_weights/sentence_bert/config.json",
+      "bytes": 745,
+      "sha256": "6a7e130bc39a770a4b1a1ec78e95c8206c4dc3003e82b40ed939a1128bd18449",
+      "purpose": "Local Sentence-BERT tokenizer/encoder",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "APACHE_2_DECLARED_MODEL_CARD_RETAIN_LICENSE_AND_ATTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/encoder_weights/sentence_bert/config_sentence_transformers.json",
+      "bytes": 284,
+      "sha256": "a242b9debd625b29b80b2bec22bc14d95f535a6b4b39913ff86da4f22874fa93",
+      "purpose": "Local Sentence-BERT tokenizer/encoder",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "APACHE_2_DECLARED_MODEL_CARD_RETAIN_LICENSE_AND_ATTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/encoder_weights/sentence_bert/model.safetensors",
+      "bytes": 90864192,
+      "sha256": "1377e9af0ca0b016a9f2aa584d6fc71ab3ea6804fae21ef9fb1416e2944057ac",
+      "purpose": "Local Sentence-BERT tokenizer/encoder",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "APACHE_2_DECLARED_MODEL_CARD_RETAIN_LICENSE_AND_ATTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/encoder_weights/sentence_bert/modules.json",
+      "bytes": 429,
+      "sha256": "fa7d796a215e1b2416773062891923b191fc5a4849bc44e322997433c90f459c",
+      "purpose": "Local Sentence-BERT tokenizer/encoder",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "APACHE_2_DECLARED_MODEL_CARD_RETAIN_LICENSE_AND_ATTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/encoder_weights/sentence_bert/sentence_bert_config.json",
+      "bytes": 241,
+      "sha256": "3084164002c0bca01b0259c5327123803fce32e660a57feb93184ffead186fc8",
+      "purpose": "Local Sentence-BERT tokenizer/encoder",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "APACHE_2_DECLARED_MODEL_CARD_RETAIN_LICENSE_AND_ATTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/encoder_weights/sentence_bert/tokenizer.json",
+      "bytes": 711661,
+      "sha256": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0",
+      "purpose": "Local Sentence-BERT tokenizer/encoder",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "APACHE_2_DECLARED_MODEL_CARD_RETAIN_LICENSE_AND_ATTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/encoder_weights/sentence_bert/tokenizer_config.json",
+      "bytes": 594,
+      "sha256": "4817907ff3846ed899a62cccad0193c21d0792130c6139d8362187153eeff283",
+      "purpose": "Local Sentence-BERT tokenizer/encoder",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "APACHE_2_DECLARED_MODEL_CARD_RETAIN_LICENSE_AND_ATTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/encoder_weights/torch/checkpoints/efficientnet_b0_rwightman-7f5810bc.pth",
+      "bytes": 21444401,
+      "sha256": "7f5810bc96def8f7552d5b7e68d53c4786f81167d28291b21c0d90e1fca14934",
+      "purpose": "CPU EfficientNet-B0 encoder weights; upstream model/training-data review pending",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/final_inventory_config.json",
+      "bytes": 455,
+      "sha256": "0611d71ce12a33852ae3f2c880ad138f211b3ee5f907361c8cdbae658651defd",
+      "purpose": "Original residual uncertainty or inventory policy/export",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/final_inventory_recommendations.csv",
+      "bytes": 5330440,
+      "sha256": "043191b07459a4bad31785f664ddb9dee7a5ce5fe40956ca8c413d7e9d82f84b",
+      "purpose": "Preserved original export, not read by deployed policy calculator",
+      "profile": "preservation",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/final_model_config.json",
+      "bytes": 1459,
+      "sha256": "37afc62e9c633c3a7e58f85dc058943b62c3f567e61a9f2e2258d7f86155f846",
+      "purpose": "Original trained/configured runtime pipeline",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/final_regression_model.pkl",
+      "bytes": 294473,
+      "sha256": "02d0baa95fe5c0e3e6aece5e2a8ebd77afcafb0a80735a5bec7b1d09161bbcb2",
+      "purpose": "Original trained/configured runtime pipeline",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/final_uncertainty_config.json",
+      "bytes": 1156,
+      "sha256": "da8fa4930c10599a649c07ef859005f5783e68fb267722eb9750006d75f20d2e",
+      "purpose": "Original residual uncertainty or inventory policy/export",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/image_pca.pkl",
+      "bytes": 1319850,
+      "sha256": "d1a4d6550ebe2206fbcbde075db62b535175ddc5dce77ba5b3b9dbba10440c6b",
+      "purpose": "Fitted image/text PCA fusion, unchanged training-time transforms",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/model_feature_columns.json",
+      "bytes": 36994,
+      "sha256": "409831f281581c93aa7ff669b3a8bc34bce5dd9aa0c5b07d5dfd399cc96ef427",
+      "purpose": "Original 437/594 feature ordering and regression preprocessing",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/multimodal_catalog.parquet",
+      "bytes": 39543491,
+      "sha256": "c77c487accc3fce3645dcf1569942e3c2ea396321e4845625e16df77f296fe80",
+      "purpose": "105542 aligned historical catalog metadata rows",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/product_classification/classification_config.json",
+      "bytes": 2930,
+      "sha256": "d76950b86210ca0611f7598c6d94d99fd1d415699b485596c41de55fadb68edd",
+      "purpose": "Linear SVM categories/weights and recorded recognition evaluation",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/product_classification/classification_confusion_matrix.csv",
+      "bytes": 21338,
+      "sha256": "6be7444b977a3ed32d8ef277681e11d25dac9e27ab2835886443d96ece7b85e3",
+      "purpose": "Linear SVM categories/weights and recorded recognition evaluation",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/product_classification/classification_confusion_matrix.png",
+      "bytes": 230469,
+      "sha256": "47391d2f37cd3c2de327bdf8b62aa6d80a6823c65f5284a28dfd463a57fdf32d",
+      "purpose": "Linear SVM categories/weights and recorded recognition evaluation",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/product_classification/classification_model_comparison.csv",
+      "bytes": 299,
+      "sha256": "69efcb7d1ba0f82988ceefb3ffeaa5d6523f42e66be09fd877873d471971c07d",
+      "purpose": "Linear SVM categories/weights and recorded recognition evaluation",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/product_classification/classification_per_category.csv",
+      "bytes": 5007,
+      "sha256": "8f2ea6ad370cc9db493afb3a5e41d223013b053eb2a8fcf1f22595a656e5b2ec",
+      "purpose": "Linear SVM categories/weights and recorded recognition evaluation",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/product_classification/classification_test_metrics.csv",
+      "bytes": 267,
+      "sha256": "23bfc0c6d335f219b6ae08c51f5f5b17ed8c5b64dd677f94340e5f8ac02e6374",
+      "purpose": "Linear SVM categories/weights and recorded recognition evaluation",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/product_classification/classification_test_predictions.csv",
+      "bytes": 472715,
+      "sha256": "b7c3df6904c79f5c893a38831ef46d1deddafcd48832485f2d4ea04d6894aa52",
+      "purpose": "Linear SVM categories/weights and recorded recognition evaluation",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/product_classification/classification_test_report.json",
+      "bytes": 721,
+      "sha256": "555e8359a3baba75b39f81be85174355099f2ceb4f0d703dde3e1b386ce181bc",
+      "purpose": "Linear SVM categories/weights and recorded recognition evaluation",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/product_classification/fashion_product_classifier.pkl",
+      "bytes": 617997,
+      "sha256": "93824c14ff52f27e1d27c705a42fee6e4a19949a46a087b34bc4ec937aa981b0",
+      "purpose": "Linear SVM categories/weights and recorded recognition evaluation",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/product_classification/image_text_consistency_report.json",
+      "bytes": 2126,
+      "sha256": "ee6efd5ee769e1dac75131714638b125598c7c38045ffe1cd9a21683d732b770",
+      "purpose": "Linear SVM categories/weights and recorded recognition evaluation",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/product_classification/image_text_consistency_tests.csv",
+      "bytes": 936,
+      "sha256": "3591dcff6e759ce68f8ee9978ee2c86e7b0c2a462f5522394d9b2ad897bc6146",
+      "purpose": "Linear SVM categories/weights and recorded recognition evaluation",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/product_classification/live_category_test.json",
+      "bytes": 695,
+      "sha256": "5298ef36f105f38a5e37e297dd20b62260a201d9ec3d746aff92e27764ec8511",
+      "purpose": "Linear SVM categories/weights and recorded recognition evaluation",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/product_demand_profiles.parquet",
+      "bytes": 2151532,
+      "sha256": "4e30f42de63825de20cb7c576dc1355e8e5d23da7a4bfac569d54540704ee5d7",
+      "purpose": "Historical sales/maturity/temporal eligibility profiles",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/regression_preprocessor.pkl",
+      "bytes": 43053,
+      "sha256": "dc76fb34123d567773cb87b8beee0aeff73cac346179c8506198754a0defc9a4",
+      "purpose": "Original 437/594 feature ordering and regression preprocessing",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/selected_image_encoder_config.json",
+      "bytes": 3700,
+      "sha256": "6c48b789c8ce7e55c0c350ccf93e7b94809389df8f5cb2a15fb399a361f938d9",
+      "purpose": "Original trained/configured runtime pipeline",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/selected_text_encoder_config.json",
+      "bytes": 3959,
+      "sha256": "704a22d0ac360d367e9482ae8133569545b63b86726bac7232d23d8183b57e77",
+      "purpose": "Original trained/configured runtime pipeline",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/temporal_feature_config.json",
+      "bytes": 21474,
+      "sha256": "24d5944c6db67d7f857bc0c8d3e0021818057f5ac52b813470e23b5b43cfff61",
+      "purpose": "Original 437/594 feature ordering and regression preprocessing",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/text_pca.pkl",
+      "bytes": 200602,
+      "sha256": "af3fa9c38b80c84a3adf14c9bb5724f5605bdc06673545873031e79e7fcdfd2d",
+      "purpose": "Fitted image/text PCA fusion, unchanged training-time transforms",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/text_templates_config.json",
+      "bytes": 841,
+      "sha256": "ede17c9bb9923c42f18f51ec12eab04dc8730c0e8ea3db0a605af3c6eee5ffc4",
+      "purpose": "Original trained/configured runtime pipeline",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/weekly_forecast_config.json",
+      "bytes": 619,
+      "sha256": "db85c9da0c5739cf82631d6bd2001801e7ef87c81495745a341177d70d2502e9",
+      "purpose": "Four original weekly LightGBM models and reconciliation configuration",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/weekly_models/demand_w1_model.pkl",
+      "bytes": 734076,
+      "sha256": "5a3049086ee1e0dccb5f0e391f6111c823b0af36a6a9585f9334435333670581",
+      "purpose": "Four original weekly LightGBM models and reconciliation configuration",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/weekly_models/demand_w2_model.pkl",
+      "bytes": 745497,
+      "sha256": "7dc635a84717b9ad6713c9bec14026154dd290287861942e04ca18db4c44277a",
+      "purpose": "Four original weekly LightGBM models and reconciliation configuration",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/weekly_models/demand_w3_model.pkl",
+      "bytes": 748386,
+      "sha256": "7e2ba7feb180ea63669758dcf5a3856f8f3440a33b7232ff1422a62bc09b7129",
+      "purpose": "Four original weekly LightGBM models and reconciliation configuration",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "artifacts/weekly_models/demand_w4_model.pkl",
+      "bytes": 750202,
+      "sha256": "a9721c49eaf3f085e85907d5b31d64002d98452713c93970aaa2ae18251cfc0e",
+      "purpose": "Four original weekly LightGBM models and reconciliation configuration",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": true
+    },
+    {
+      "path": "demo/test_product.jpg",
+      "bytes": 285382,
+      "sha256": "46a76f75e5461b605576c714aeacd2288a0bfd16e1e31e8f813f0fab75561278",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "docs/design_evidence/phase04/original_artifact_hashes.json",
+      "bytes": 5512,
+      "sha256": "93a023699f1c6d07eb0c21fc7af6569ecfbf1649f893784cbce5ab0de394a940",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "docs/design_evidence/phase04/reference_prediction.json",
+      "bytes": 7019,
+      "sha256": "4d05c61903549a4d8bb63853b149f48663ef02e9f8f58bac4c15fa9facb0f7b5",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "docs/design_evidence/phase05/archive_verification.json",
+      "bytes": 777,
+      "sha256": "8fe42b3533327cf865e334988f1a9037f18f4bd1c0c327027159f902a303186b",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "docs/design_evidence/phase05/reference_prediction.json",
+      "bytes": 10533,
+      "sha256": "68fe34c2482392f72808cc4d209aa233fc363432336ca46621505d849cff08f6",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "research_insights/person1_fusion_outputs/pca_summary.csv",
+      "bytes": 117,
+      "sha256": "27e2aa187236228906498b14908dcee916f72d2a0c9cf8e7fa6b35608c3a16e0",
+      "purpose": "Required Research page evidence",
+      "profile": "research",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "research_insights/person4_regression_outputs/final_model/transformed_feature_names.json",
+      "bytes": 18196,
+      "sha256": "9cffab5c3d154ce62b24222bad8222b6089f4a9a6d76a3d2957e4a1d0dff1925",
+      "purpose": "Runtime feature schema",
+      "profile": "core",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "research_insights/person4_regression_outputs/optimized_full_model_comparison.csv",
+      "bytes": 5417,
+      "sha256": "0066c53b27d81fc46c3914b35baf20784ca34e64fdc728fb94e9ebcd085c208f",
+      "purpose": "Required Research page evidence",
+      "profile": "research",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase00/artifact_inventory.json",
+      "bytes": 13654,
+      "sha256": "4eae8bb6ed23d47efc7022b83c449db622b9ea5b42bfacb14fb2be8544c6a592",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase00/audit_results.json",
+      "bytes": 11015,
+      "sha256": "ca76f4bd428632225cea2df7e6360a5736f230fdecf9c9e432395bcbdf76ca5e",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase00/streamlit_smoke.json",
+      "bytes": 177,
+      "sha256": "f50b7eca409037a84cf9b74108d6a4520aaf7135020a05064147af9087c470f6",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase01/backend_audit.json",
+      "bytes": 4069,
+      "sha256": "cfa5a529bf8e2e6e47f9aab3bd788064c1e5dad78f87466c9f1d72398e8cc56b",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase01/baseline.json",
+      "bytes": 19377,
+      "sha256": "15271fd558fe363910c5fd1dd18a92838f43c5751b92119ee7799c4b1be7b6f5",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase01/baseline_raw_0.json",
+      "bytes": 14714,
+      "sha256": "3c92cea5c87ff57ce83345fa2659f87090ee6843170be4fe05e383e15fee34d1",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase01/baseline_raw_1.json",
+      "bytes": 14699,
+      "sha256": "114fe820b556718bbb8dc8eb41fc42c6640014acc7b6bb4e29c47d32baf2660c",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase01/feature_parity_results.json",
+      "bytes": 151615,
+      "sha256": "bef4c7a21d7fd96ba0a9febe889b3a40112dd8cb3e9f0ac5e64a410cc7d1ddf2",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase01/normalization_test_results.json",
+      "bytes": 515,
+      "sha256": "0834ec5a852c3d29fd868cd6a86bb35d3c2673146d87e82abc3f923d4d38a60d",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase01/performance_report.json",
+      "bytes": 1923,
+      "sha256": "1cdd904e6090b57cb0b3c2c8f88be30fcea026b445edce25ca71c613b4f95e3e",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase01/phase00_recheck/artifact_inventory.json",
+      "bytes": 13654,
+      "sha256": "4eae8bb6ed23d47efc7022b83c449db622b9ea5b42bfacb14fb2be8544c6a592",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase01/phase00_recheck/audit_results.json",
+      "bytes": 11694,
+      "sha256": "30c23c18151a7ab5419379ea8a2f67f16898ea4b90298b01060e594c9f5f97a1",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase01/reference_prediction.json",
+      "bytes": 31987,
+      "sha256": "2acfc56cbca080d80e8b5d2e5c125ad25562af1eb6cda01748c4a0dcc1c07e99",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase01/test_summary.json",
+      "bytes": 3208,
+      "sha256": "7f7e2cfc5123ee5a444a97aa9eba925fad93ead6fa2604cd5e72bed6506365a0",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase02/architecture_report.json",
+      "bytes": 2213,
+      "sha256": "0ba945a4cf648598a09867e510957eb6973bad3c9c7ee74b199accab34c6ecb0",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase02/browser_test_results.json",
+      "bytes": 1391,
+      "sha256": "af2f765d883975a92fe42cd238845171ef697c287607c7ace2e3d9d7753ff696",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase02/component_integration_results.json",
+      "bytes": 1529,
+      "sha256": "d74671b7ded4d7178abd8b6dc25832774ce479e86f381669071f47c6119c2dd6",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase02/end_to_end_test_results.json",
+      "bytes": 9071,
+      "sha256": "58a38fffe1dfa5a6c3c24acd62fcd03f068537c202dccec0e0591f749d070c13",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase02/navigation_test_results.json",
+      "bytes": 1622,
+      "sha256": "672c0767e20acd83a373d4dfe8cbe8894282c483165828b6735982b9242a2dd8",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase02/phase01_regression_results.json",
+      "bytes": 350,
+      "sha256": "89b46642faf948a6994353e2e1523a01df8f5b90eda7caf37ef014b9bae8a7ff",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase02/session_state_test_results.json",
+      "bytes": 1675,
+      "sha256": "56a5ffa83a4d0c65eb71b2d78b99ab96ffa3f98e97f59731b6c9fc18528e183c",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase02/startup_performance.json",
+      "bytes": 610,
+      "sha256": "515b49f7ccb02d70831e8bc5e29c21e222d25d223f42a017c3ba9c1ab778f984",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase02/test_summary.json",
+      "bytes": 2622,
+      "sha256": "483990382a4c32210a740c70d232cd000bc875c86a0743a2e20930c05e4bfaf3",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase02_5/environment.json",
+      "bytes": 231,
+      "sha256": "c6ee117d1fffd526da75dee526125be39501fc7b040c9414cfff7fe6d729d1ee",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase02_5/final_verification.json",
+      "bytes": 873,
+      "sha256": "927d1296b211e0dadd458bdba2ae6332013d4d3c61b203762b898acdd117c97b",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase02_5/model_compatibility.json",
+      "bytes": 206,
+      "sha256": "76f877fe2b3d403016bcb38a6837abc761a4a70920df2b32ea4025e857991541",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase02_5/original_artifact_hashes.json",
+      "bytes": 5512,
+      "sha256": "93a023699f1c6d07eb0c21fc7af6569ecfbf1649f893784cbce5ab0de394a940",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase02_5/package_integrity.json",
+      "bytes": 25407,
+      "sha256": "b97b45aeade5893f0e88c00e733c08f229186292cd344e613e630255a3e1d054",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase02_5/performance.json",
+      "bytes": 480,
+      "sha256": "4f4681da83e3cff4e5bcbe713ef19f0f2864079e07f1e180398c0aa7090e6571",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase02_5/reference_prediction.json",
+      "bytes": 9538,
+      "sha256": "059fa7d000f815d1a820f2886649834bdf152592dc2a0ccaa8af8a1c17e0991e",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase02_5/scientific_test_summary.json",
+      "bytes": 109,
+      "sha256": "dbec9594ed498437db754944500e8d5322e648969e26370b9a2e08d6a4e03470",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "tests/phase02_5/ui_integration.json",
+      "bytes": 289,
+      "sha256": "33511baf58a2ffa9cf849f9282d2dcc7189e7a287885e9c08a1f9ac1204b8af9",
+      "purpose": "Existing real-model integration fixture or reference evidence",
+      "profile": "tests",
+      "required_for_runtime": false,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/README.md",
+      "bytes": 760,
+      "sha256": "ceb78ef644f67a2b27f5f72ba3b3ac57e8274754ad1cc1671839f242b164f473",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/SCIENTIFIC_RELEASE_REPORT.json",
+      "bytes": 1192,
+      "sha256": "a110e362a645401409c1641a1a91362a10abb8b715e860a33ce2f82ea7920354",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/SHA256_MANIFEST.json",
+      "bytes": 16245,
+      "sha256": "7617de5a422dded9c9f59ad906c704157aaa82f8910b67f955bcd3969dffe2e8",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/candidate_artifacts/grouped_scaled_candidate_config.json",
+      "bytes": 2140,
+      "sha256": "8a9b2f357fe7ef9b7158c0c200cd1fd1b082055a031c051de996ea503a629a13",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/candidate_artifacts/grouped_scaled_residuals.npz",
+      "bytes": 84208,
+      "sha256": "ffdbcc769913e8a888558982012272e51aa0d95671b2fd65e0b25937d03f7f0f",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/candidate_artifacts/reference_product_expected_output.json",
+      "bytes": 599,
+      "sha256": "c404532a05b85eb6059a0443bd141783ef2805efc3cd382f8671503a7ca9b14d",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/candidate_artifacts/weekly_forecast_config.json",
+      "bytes": 1066,
+      "sha256": "39153050c0499ddf926c49536f896ea3ef6f3090e7f710f8aa1cab0ca81ae9da",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/adaptive_uncertainty/coverage_comparison.png",
+      "bytes": 66424,
+      "sha256": "18723cb0a04476b71fa594b610d2aae3e883c52fbf59d8c061236636c3cb0cff",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/adaptive_uncertainty/example_interval_comparison.csv",
+      "bytes": 1634,
+      "sha256": "2e2c5a67c5f08019d1f7909ee8fd9313e3be3d83ee19d8a0cd6a7bbad9214093",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/adaptive_uncertainty/group_method_comparison.csv",
+      "bytes": 1431,
+      "sha256": "bb7ffa00091c951873b0974e8efb35583bc55d1e33a9801b67221c6cb968c759",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/adaptive_uncertainty/overall_method_comparison.csv",
+      "bytes": 453,
+      "sha256": "9575603808e89b89a4c4a0ab10daaa9bc07465ce9095edc0f76c0a99ef61de4c",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/adaptive_uncertainty/width_comparison.png",
+      "bytes": 62408,
+      "sha256": "52de6044efd3527540673a047bb29c879f3a390c55bb7337b2ea1f4f5cfe64f0",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/distribution_shift_diagnosis/distribution_shift_report.json",
+      "bytes": 1456,
+      "sha256": "a8a06b6f78ce9c5ceeacaa4e2ffc14fa561ec988e5ecfadc0e60e4e9233ee0df",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/distribution_shift_diagnosis/forecast_bias_comparison.png",
+      "bytes": 45938,
+      "sha256": "cb4cc61254edb9643e674fcbcc4b72bab791dd107ac366bc8fe81e59c893a353",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/distribution_shift_diagnosis/residual_distribution_comparison.csv",
+      "bytes": 2987,
+      "sha256": "98965fd7c39fb2846700ea8f63bd00cb4ec237328a71212553074e74863193ec",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/distribution_shift_diagnosis/validation_role_comparison.csv",
+      "bytes": 740,
+      "sha256": "b6a28974ef966fc85583d52a3190a1b2a4cd5b93752effb68a9d36b752db0abb",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/final_group_calibration.csv",
+      "bytes": 308,
+      "sha256": "e1bc650ba579e124140b53f6591e7eaf0985c9ffe647e32a12c7cf049950b753",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/final_scientific_evaluation/final_acceptance_checks.csv",
+      "bytes": 193,
+      "sha256": "7d635353207f3bd6caae69bcee6782ad248edc873b4c660c136614ca459b9761",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/final_scientific_evaluation/final_economic_comparison.csv",
+      "bytes": 1702,
+      "sha256": "56d5d445c6babf0e53a585fee1f4efe351bc0b44ebed0c1b5a446a4599bc310a",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/final_scientific_evaluation/final_inventory_policy_comparison.csv",
+      "bytes": 7366,
+      "sha256": "5038009725e002bb199ce8abffb8a365a39b8606bd5ce592aa932c4aa684ee5d",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/final_scientific_evaluation/final_scientific_evaluation_report.json",
+      "bytes": 1564,
+      "sha256": "714e5f0983f57e347f45654b1804e585ff251aaf3676f15da562ac8145bb875f",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/final_scientific_evaluation/final_uncertainty_detailed_metrics.csv",
+      "bytes": 1159,
+      "sha256": "615e5e77f8fa90681f5b5d90d780056c942bffef7263d47dc7a798e42b793851",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/final_scientific_evaluation/final_uncertainty_group_metrics.csv",
+      "bytes": 1001,
+      "sha256": "99d51704013d6ba8c46508390f016a39a06abd1484a29281aeaf51d674d5d150",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/final_scientific_evaluation/final_uncertainty_metrics.csv",
+      "bytes": 314,
+      "sha256": "58a252aee5952053bb1563f342410eaf3217d42787973470f6a01d3c75490a56",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/final_scientific_evaluation/risk_estimation_summary.csv",
+      "bytes": 1122,
+      "sha256": "6fa7d9e5290b9c29a25ac2707184b5f2f0708833cf9dcbac2afc24a9450704d1",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/fixed_origin_evaluation/fixed_acceptance_checks.csv",
+      "bytes": 292,
+      "sha256": "fcbf20d830fe85138565fce28ee0e7dcf186c072dbc35b4468ffe447d2e8b7a7",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/fixed_origin_evaluation/fixed_economic_ranking.csv",
+      "bytes": 282,
+      "sha256": "765e8e74405e51bc7962639db4ac9ba1ea064b26a8b0dff800673f2e9e8ae727",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/fixed_origin_evaluation/fixed_forecast_fold_metrics.csv",
+      "bytes": 2327,
+      "sha256": "76853a1f23f88679e752b3c8e09c27744f187ad0df06c08b8e5768abc247421e",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/fixed_origin_evaluation/fixed_inventory_metrics.csv",
+      "bytes": 29005,
+      "sha256": "a3db09c3a7dd9386918c555a110a1ecd7bf4395fd24c3c3a1a76330cf660d6b3",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/fixed_origin_evaluation/fixed_origin_evaluation_report.json",
+      "bytes": 655,
+      "sha256": "895acddd038006f93ef98657e9c19ba312234310cb6dbf56cba7d16c39c3bee9",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/fixed_origin_evaluation/fixed_risk_metrics.csv",
+      "bytes": 7969,
+      "sha256": "ccb6b04bd75826ac619c60b9aa179a080bc4d987b52e24dcae73ba1881014109",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/fixed_origin_evaluation/fixed_risk_summary.csv",
+      "bytes": 516,
+      "sha256": "b7597c797bca4509e869864c05684562afdfd4fc51311ab134cb4b58389c668b",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/fixed_origin_evaluation/fixed_uncertainty_metrics.csv",
+      "bytes": 3739,
+      "sha256": "fe0e8229cacada422783552ab27bbcdeb84eb20350476560ea9e6a18b69c2441",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/fixed_origin_evaluation/fixed_uncertainty_summary.csv",
+      "bytes": 392,
+      "sha256": "8800e7bb39c8e953f19acf97059a56165abbb73e76f22c797aed40d2745e41cd",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/fixed_origin_experiment/fixed_retrieval_report.json",
+      "bytes": 272,
+      "sha256": "4d9c0da0bf1bfb1e16d1e4b5ba62ed1146d63e7f7233b30e64373e425c6da563",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/fixed_origin_experiment/fixed_retrieval_summary.csv",
+      "bytes": 261,
+      "sha256": "0b79dc9239a154cf17fa56514513beffb5614d5224a32675cbaac3b6c1d388fb",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/fixed_origin_verification/fixed_origin_audit_report.json",
+      "bytes": 436,
+      "sha256": "649651c3ed123eae130613afaab503415cc06304785d90324c45c90ddcdcbdfc",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/forecast_bias_experiments/fold_pca_report.csv",
+      "bytes": 238,
+      "sha256": "737f29975be8d305dcd906fbd1ac02352df35a4fefe3c7c675edd38341c490cb",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/forecast_bias_experiments/forecast_bias_comparison.png",
+      "bytes": 48978,
+      "sha256": "3b429b0da1939811f45357bcd3e63133421f28f5b12844cae0dcb66e927471af",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/forecast_bias_experiments/forecast_bias_experiment_report.json",
+      "bytes": 593,
+      "sha256": "7ebac5158cb95b100fb501e8745548203ff94545d292c6833d50b06399b93e33",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/forecast_bias_experiments/forecast_method_comparison.csv",
+      "bytes": 1391,
+      "sha256": "d3a05b50cf2d3ad8b6b7fb529c04f562e7928a3e856e11beaa6efc1f27888289",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/forecast_bias_experiments/forecast_wape_comparison.png",
+      "bytes": 47452,
+      "sha256": "b08b0e47d4ad44ef99663fdcdb8f125ecd503545b4640912bcfd1dbd585ff0f2",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/forecast_bias_experiments/pooled_forecast_metrics.csv",
+      "bytes": 2234,
+      "sha256": "0e56fef888f8430e1fda532ae175f2b7450a134877a09b4f6fda46a62d2c9981",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/forecast_bias_experiments/temporal_fold_metrics.csv",
+      "bytes": 6392,
+      "sha256": "7df8d9665d4a36ea846821744ef58d12ff79874cca6f883286c000e237f4d396",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/full_feature_experiments/analog_feature_audit.csv",
+      "bytes": 1150,
+      "sha256": "45a640cdd13fea16b1720bb7f920738f983cb37dc9efcf4cef33d0cfa590dd63",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/full_feature_experiments/fold_metrics_checkpoint.csv",
+      "bytes": 5039,
+      "sha256": "feadf8abc005da655ac2d0e180078d377351a05be57f830bfaf50b1b6bb8dd02",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/full_feature_experiments/fold_preprocessing_report.csv",
+      "bytes": 333,
+      "sha256": "dfe5bdf199de7145caf7f34f522b842f5781754e7dbd0b2a32fff51afd42a1fc",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/full_feature_experiments/full_feature_experiment_report.json",
+      "bytes": 725,
+      "sha256": "1d03c4944c3ca810660b5219ac1a2f5e920a690f55c6918f2ab348d6338dd498",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/full_feature_experiments/full_feature_fold_metrics.csv",
+      "bytes": 5039,
+      "sha256": "feadf8abc005da655ac2d0e180078d377351a05be57f830bfaf50b1b6bb8dd02",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/full_feature_experiments/full_feature_method_comparison.csv",
+      "bytes": 1195,
+      "sha256": "1c4d327324e20e5a25c8dd3eb4418c18ca2cc4cb5d806620daae9c411da8da23",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/full_feature_experiments/full_feature_pooled_metrics.csv",
+      "bytes": 1764,
+      "sha256": "a82599b245c5bac824ec59033288e91fd0013d75397ec162d364ca1fef3438dc",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/inventory_audit/inventory_audit_report.json",
+      "bytes": 436,
+      "sha256": "6ef47e949d4e03e0be45b6426f1ff812c9cda1c87042ac9acf20574980ead009",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/inventory_audit/inventory_baseline_metrics.csv",
+      "bytes": 866,
+      "sha256": "3d58d7d58775ee73bf0da7cab3d8e16cb15563771a06f0dea4e6d97ef054d9f1",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/inventory_audit/inventory_margin_comparison.png",
+      "bytes": 42263,
+      "sha256": "24d73a5d26af98bac7d38e84ff990ef262ae44aa9d96de6548137cf3b823ae47",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/inventory_audit/uncertainty_margin_comparison.csv",
+      "bytes": 496,
+      "sha256": "1cb04d181b145117ef7f2aea68544719acae5d2c23bf0f231345669e5f6de714",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/inventory_optimization/economic_loss_comparison.png",
+      "bytes": 72825,
+      "sha256": "5a25edca4a18912f1cc80b38fcc3bad1f4e8d5d33d947508b2ca59306926765c",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/inventory_optimization/economic_policy_ranking.csv",
+      "bytes": 239,
+      "sha256": "5fa2b6948e9b45aed373744cd0d079afc100a9bbc0c5b3fc741da919c620fee8",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/inventory_optimization/inventory_policy_comparison.csv",
+      "bytes": 10529,
+      "sha256": "d27218999960cabb0717f65ea33759dee1f78e7b5a257606fa32cd262316f7c1",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/original_model_parity.csv",
+      "bytes": 121,
+      "sha256": "ee0f080458504fa1f0614e6527d756e88e478a8d04103cd5215bcdc0fe4aff66",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/retrospective_economic_comparison.csv",
+      "bytes": 1741,
+      "sha256": "67d481c96d17f515ab8948b0b01cdb134074b08c8191ca75677874a7c4be3767",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/retrospective_interval_diagnostics.csv",
+      "bytes": 1073,
+      "sha256": "87b85d06043ad338617e1f6d1a3d50bd5a1d68f574abbda6cd6dae5dee0490e5",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/retrospective_inventory_diagnostics.csv",
+      "bytes": 8037,
+      "sha256": "fb3fe0e5ea7514a22fcd4d839f62b1175cc1a913e5f9ca6002b5c8c623193597",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/retrospective_risk_diagnostics.csv",
+      "bytes": 1120,
+      "sha256": "bb3468cc23581a2cb005ef1e85ea96862132f2fd11e7edd4b66ea37effa2229b",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/temporal_metadata_recovery/temporal_recovery_report.json",
+      "bytes": 590,
+      "sha256": "170d56bf445bcdaaec2398370e1ae6821a81aaa7adf278933bf8215ee8113a73",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/temporal_metadata_recovery/temporal_source_audit.csv",
+      "bytes": 1559,
+      "sha256": "524e1ffb8601f11593634fe39ff1db85879b297bfa0c7903dfe8f219b561b546",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/temporal_metadata_recovery/verified_temporal_boundaries.csv",
+      "bytes": 211,
+      "sha256": "27326bc4f26d1aa293d838236936147a7e6b01683166858a1c1f97f54bf2d5ef",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/uncertainty_inventory_v2/distribution_calibration_report.csv",
+      "bytes": 7200,
+      "sha256": "bc9917394ba5dd6b713dc9a9db0a56c0011bc75c804955015e6f84a61e9aa6e7",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/uncertainty_inventory_v2/economic_policy_ranking.csv",
+      "bytes": 1244,
+      "sha256": "a0ae2f6f6a995bcba40e9de172fc13420242f9657bc76d49ab9c89fe15bb822c",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/uncertainty_inventory_v2/inventory_fold_metrics.csv",
+      "bytes": 85946,
+      "sha256": "1538dcad359f2f0de919e932ab1818b9e830fa403967b13fa5ab2f1000425317",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/uncertainty_inventory_v2/inventory_v2_economic_comparison.png",
+      "bytes": 116495,
+      "sha256": "b6a82991d0d63cf707e6f564ede408f2e039f8c8a5323d9a5db5afa30e214fac",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/uncertainty_inventory_v2/risk_fold_metrics.csv",
+      "bytes": 52312,
+      "sha256": "35852b288a80b102da6c3177679159cfd2800d39ea1b6d66708bc41f67c930ce",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/uncertainty_inventory_v2/risk_summary.csv",
+      "bytes": 2955,
+      "sha256": "55d54b4a22cb2f4073a57384e02db58abb35549d0865d98221ca9a509f61d8c2",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/uncertainty_inventory_v2/standard_scenario_summary.csv",
+      "bytes": 2563,
+      "sha256": "a9b04cd7ffcb72627deaba01c3667364531f4c49909f08c0e01b4ce237877163",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/uncertainty_inventory_v2/uncertainty_fold_metrics.csv",
+      "bytes": 25801,
+      "sha256": "ed3c2a363c6000e44b27244e5860bd4320bb5e63aada20c2c7e49368aafc7116",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/uncertainty_inventory_v2/uncertainty_inventory_v2_report.json",
+      "bytes": 702,
+      "sha256": "2f5e6d3ed5ef1faa5803fc8488f6a57b43dab5ab485017a4956b8bea7d64829d",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/uncertainty_inventory_v2/uncertainty_summary.csv",
+      "bytes": 1430,
+      "sha256": "36e764371589e7574f86bbcca84211df022f96606941dba6a271bd8c4506dd95",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/weekly_verification/final_weekly_test_metrics.csv",
+      "bytes": 518,
+      "sha256": "d0485d0dad49f31ab2124a83cb65bd54c68c47862d11bdfcf911485c90e0ac06",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/weekly_verification/prediction_parity.csv",
+      "bytes": 319,
+      "sha256": "ab59ecb1e5b4eea2268dfdbbdfbc8187c9029e68b24f1a84a0d472f31b6d0961",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    },
+    {
+      "path": "updates/TrendPilot_Section7_Update/TrendPilot_Section7_Update/research_evidence/weekly_verification/weekly_verification_report.json",
+      "bytes": 584,
+      "sha256": "1d2249d558dad880511a4e0d622a3d0c5ea7db2a6e664d477d0f4b697f90b8cf",
+      "purpose": "Section 7 package member: ALL manifest-listed members required by verify_manifest, including evidence",
+      "profile": "experimental",
+      "required_for_runtime": true,
+      "sharing_status": "REVIEW_REQUIRED_NO_AUTOMATIC_REDISTRIBUTION",
+      "original_44": false
+    }
+  ],
+  "external_packages": [
+    {
+      "root": "assets/historical_catalog",
+      "manifest": "image_manifest.csv",
+      "available_images": 105100,
+      "catalog_rows": 105542,
+      "required_for_core_inference": false,
+      "sharing_status": "RESTRICTED_LOCAL_ONLY",
+      "verification": "tests/phase05_package.py; requires authorized ZIP and original catalog",
+      "archive_sha256": "eb50038b9d359cd2e6369de8ab155557dd99cadf68c2e7820f89635e2080ccb4"
+    }
+  ]
+}
